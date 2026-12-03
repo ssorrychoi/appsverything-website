@@ -1,0 +1,78 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<link rel="icon" type="image/png" sizes="48x48" href="../images/favicon-48.png">
+<link rel="apple-touch-icon" href="../images/apple-touch-icon.png">
+<title>금빛시세 개인정보처리방침</title>
+<style>
+  body { font-family: -apple-system, "Apple SD Gothic Neo", "Noto Sans KR", sans-serif; max-width: 720px; margin: 0 auto; padding: 24px 16px 48px; line-height: 1.7; color: #1d1d1b; background: #fff; }
+  h1 { font-size: 24px; } h2 { font-size: 18px; margin-top: 32px; }
+  table { border-collapse: collapse; width: 100%; font-size: 14px; }
+  th, td { border: 1px solid #ddd; padding: 8px; text-align: left; vertical-align: top; }
+  th { background: #f5f5f5; }
+  .muted { color: #666; font-size: 14px; }
+</style>
+</head>
+<body>
+<h1>금빛시세 개인정보처리방침</h1>
+<p class="muted">시행일: 2026년 12월 3일 · 개발자: AppsVerything</p>
+
+<p>금빛시세(이하 "앱")는 회원가입이 없고, 이름·전화번호·이메일 같은 개인정보를 직접 받지 않아요. 이 방침은 앱이 어떤 정보를 기기에 저장하는지, 그리고 시세를 받고 광고와 통계를 위해 어떤 정보가 전송되는지 설명해요.</p>
+
+<h2>1. 기기에 저장하는 정보</h2>
+<p>아래 정보는 사용자의 휴대폰에 저장되고, 앱 개발자나 다른 서버로 보내지 않아요. 앱을 삭제하면 함께 지워져요. 휴대폰의 자동 백업(Google 백업, iCloud 백업)을 켜 두면 사용자의 백업에 포함될 수 있어요.</p>
+<ul>
+  <li>"내 금"에 적은 내용: 금·은 종류, 이름, 무게</li>
+  <li>금액 가리기 같은 화면 설정</li>
+  <li>마지막으로 받은 시세</li>
+</ul>
+
+<h2>2. 시세를 받을 때 전송되는 정보</h2>
+<p>앱은 시세를 개발자의 시세 서버(Supabase에서 운영)에서 받고, 서버에 연결할 수 없으면 Gold API(<a href="https://gold-api.com">gold-api.com</a>)에서 직접 받아요. 이때 인터넷 연결에 필요한 IP 주소와 접속 시각 같은 기본 접속 정보가 해당 서버에 전달돼요. "내 금"에 적은 내용은 보내지 않아요.</p>
+
+<h2>3. 광고와 통계를 위해 Google에 전송되는 정보</h2>
+<p>앱은 무료로 제공되며 광고로 운영돼요. 광고를 보여 주고 앱을 고치기 위해 Google의 아래 서비스를 사용해요.</p>
+<table>
+  <tr><th>서비스</th><th>전송되는 정보</th><th>목적</th></tr>
+  <tr>
+    <td>Google AdMob<br>(광고)</td>
+    <td>광고 ID 등 기기 식별자, IP 주소(대략적인 위치 추정), 광고·앱 이용 기록(앱 실행, 광고 시청·터치), 진단 정보(앱 실행 시간, 비정상 종료 등)</td>
+    <td>광고 표시, 맞춤형 광고(동의한 경우), 광고 성과 측정, 부정 클릭 방지</td>
+  </tr>
+  <tr>
+    <td>Google Analytics for Firebase<br>(통계)</td>
+    <td>앱 인스턴스 ID, 광고 ID, 대략적인 위치(IP 기준), 앱 이용 기록(화면, 접속, 아래의 이벤트)</td>
+    <td>이용 통계와 앱 개선, 광고 성과 측정</td>
+  </tr>
+  <tr>
+    <td>Firebase Remote Config<br>(원격 설정)</td>
+    <td>국가, 언어, 시간대, 운영체제 버전, 앱 식별 정보</td>
+    <td>광고를 보여 줄지 같은 설정을 원격으로 조정</td>
+  </tr>
+</table>
+<p>앱이 따로 보내는 이벤트는 "내 금" 항목 추가·수정(금·은의 종류만), "내 금"을 적었는지 여부(예·아니오), 광고 수익(Google이 광고마다 알려 주는 금액)이에요.</p>
+<p><strong>"내 금"에 적은 이름, 무게, 계산한 금액은 어디로도 보내지 않아요.</strong></p>
+<p>Google에 보내는 정보는 암호화(TLS)되어 전송돼요. Google의 정보 처리는 <a href="https://policies.google.com/privacy?hl=ko">Google 개인정보처리방침</a>을 따르며, Google이 파트너 앱의 정보를 사용하는 방식은 <a href="https://policies.google.com/technologies/partner-sites?hl=ko">여기</a>에서 볼 수 있어요.</p>
+
+<h2>4. 광고 동의와 선택</h2>
+<ul>
+  <li>유럽 등 동의가 필요한 지역에서는 앱을 처음 열 때 광고 동의 화면이 나오며, 시세 화면 아래의 "광고 개인정보 설정"에서 언제든 바꿀 수 있어요.</li>
+  <li>iPhone에서는 앱이 추적 허용 여부를 한 번 물어요. 허용하지 않아도 앱은 똑같이 쓸 수 있어요.</li>
+  <li>휴대폰 설정에서 광고 ID를 재설정하거나 맞춤 광고를 끌 수 있어요 (Android: 설정 → 개인정보 보호 → 광고).</li>
+</ul>
+
+<h2>5. 아동</h2>
+<p>이 앱은 만 14세 미만 아동을 대상으로 하지 않아요.</p>
+
+<h2>6. 보관과 삭제</h2>
+<p>기기의 정보는 앱을 삭제하면 지워져요. Google, Supabase, Gold API에 전달된 정보의 보관 기간과 삭제는 각 서비스의 정책을 따라요. 개발자는 사용자를 직접 식별할 수 있는 정보를 따로 보관하지 않아요.</p>
+
+<h2>7. 문의</h2>
+<p>개인정보 관련 문의: <a href="mailto:contact@appsverything.com">contact@appsverything.com</a></p>
+
+<h2>8. 변경</h2>
+<p>이 방침이 바뀌면 이 페이지에 바뀐 내용과 시행일을 알려 드려요.</p>
+</body>
+</html>
